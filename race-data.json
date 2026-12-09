@@ -77,17 +77,28 @@
                                      "Dan":  0,
                                      "Sammie":  0
                                  }
+                  },
+                  {
+                      "week":  8,
+                      "values":  {
+                                     "Alex":  0,
+                                     "Goran":  0,
+                                     "Ray":  0,
+                                     "Mark":  0,
+                                     "Dan":  0,
+                                     "Sammie":  0
+                                 }
                   }
               ],
     "chairs":  [
                    {
-                       "name":  "Mark",
+                       "name":  "Alex",
                        "week":  1
                    },
                    {
-                       "name":  "Dan",
+                       "name":  "Goran",
                        "week":  1
                    }
                ],
-    "updatedAt":  "2026-12-09T20:30:32.9971664Z"
+    "updatedAt":  "2026-12-09T20:33:46.1890801Z"
 }
