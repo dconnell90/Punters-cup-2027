@@ -103,13 +103,13 @@
               ],
     "chairs":  [
                    {
-                       "name":  "Alex",
+                       "name":  "Ray",
                        "week":  1
                    },
                    {
                        "name":  "Goran",
-                       "week":  1
+                       "week":  2
                    }
                ],
-    "updatedAt":  "2026-12-13T16:55:26.4026696Z"
+    "updatedAt":  "2026-12-19T20:39:51.2746033Z"
 }
